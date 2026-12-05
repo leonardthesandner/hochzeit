@@ -480,6 +480,24 @@
       color: var(--olive);
     }
 
+    /* ---------- Gut zu wissen ---------- */
+    .infos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+      gap: 3rem 3.5rem;
+      text-align: center;
+    }
+    .info .heart { margin: 0 auto 0.75rem; }
+    .info h3 { font-size: 1.5rem; }
+    .info p { color: var(--ink-soft); max-width: 24rem; margin: 0 auto; }
+    .info .info-accent {
+      font-family: var(--script);
+      font-size: 2rem;
+      line-height: 1.2;
+      color: var(--ink);
+      margin-bottom: 0.5rem;
+    }
+
     /* ---------- Zusage ---------- */
     .rsvp-head { text-align: center; }
     .rsvp-head p { color: var(--ink-soft); max-width: var(--measure); margin: 1.5rem auto 0; }
@@ -702,6 +720,7 @@
     <a href="#ablauf">Der Tag</a>
     <a href="#anreise">Anreise</a>
     <a href="#menue">Menü</a>
+    <a href="#infos">Infos</a>
     <a href="#zusage">Zusage</a>
     <span class="nav-line" aria-hidden="true"></span>
   </nav>
@@ -942,6 +961,34 @@
           <div class="course">
             <p class="course-name">Dessert</p>
             <h3>Überraschung</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="infos">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Gut zu wissen</h2>
+          <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
+        </div>
+
+        <div class="infos-grid">
+          <div class="info">
+            <svg class="heart" aria-hidden="true"><use href="#heart"/></svg>
+            <h3>Adults only</h3>
+            <p>Wir lieben eure Kleinen, möchten unseren Hochzeitstag aber gerne in einer Erwachsenenrunde feiern. Wir bitten euch daher um Verständnis, dass unsere Hochzeit den großen Gästen vorbehalten ist.</p>
+          </div>
+          <div class="info">
+            <svg class="heart" aria-hidden="true"><use href="#heart"/></svg>
+            <h3>Dresscode</h3>
+            <p class="info-accent">Elegant &amp; Chic</p>
+            <p>Wir freuen uns auf euren schönsten festlichen Look! Lasst der Braut ihren großen Auftritt und überlasst Weiß-, Creme- und Beigetöne ihr.</p>
+          </div>
+          <div class="info">
+            <svg class="heart" aria-hidden="true"><use href="#heart"/></svg>
+            <h3>Falls etwas dazwischenkommt</h3>
+            <p>Ob Krankheit oder andere unvorhersehbare Umstände – sollte euch die Teilnahme trotz Zusage nicht möglich sein, gebt uns bitte unbedingt so früh wie möglich Bescheid. Da wir für jeden Gast verbindlich planen, hilft uns eine rechtzeitige Absage sehr.</p>
           </div>
         </div>
       </div>
