@@ -476,12 +476,22 @@
     /* ---------- Gut zu wissen ---------- */
     .infos-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(20rem, 100%), 1fr));
       gap: 3rem 3.5rem;
       text-align: center;
     }
     .info h3 { font-size: 1.5rem; }
     .info p { color: var(--ink-soft); max-width: 24rem; margin: 0 auto; }
+    .info .contacts { margin-top: 0.75rem; color: var(--ink); }
+    .info .contacts span { display: block; }
+    .info .contacts a {
+      color: var(--olive-dark);
+      font-weight: 500;
+      white-space: nowrap;
+      display: inline-block;
+      min-height: 44px;
+      line-height: 44px;
+    }
     .info .info-accent {
       font-family: var(--script);
       font-size: 2rem;
@@ -731,7 +741,7 @@
       <svg class="orn orn-2" aria-hidden="true"><use href="#orn"/></svg>
       <p class="kicker">auf</p>
       <p class="place">Schloss Egg</p>
-      <a class="btn" href="#zusage">Jetzt zusagen</a>
+      <a class="btn" href="#zusage">Jetzt rückmelden</a>
     </div>
 
     <div class="hero-art">
@@ -824,7 +834,7 @@
                 <time datetime="00:00">0:00</time>
                 <div>
                   <h3>Ende</h3>
-                  <p>Der Shuttle-Bus fährt um 0:15 Uhr zurück nach Regensburg.</p>
+                  <p>Der Shuttle-Bus fährt um 0:30 Uhr zurück nach Regensburg.</p>
                 </div>
               </li>
             </ol>
@@ -861,11 +871,11 @@
           <dl class="rides">
             <div>
               <dt>Hinfahrt</dt>
-              <dd><strong>12:00 Uhr</strong> ab Regensburg Hauptbahnhof, am Wendehammer</dd>
+              <dd><strong>12:30 Uhr</strong> ab Regensburg Hauptbahnhof, am Wendehammer</dd>
             </div>
             <div>
               <dt>Rückfahrt</dt>
-              <dd><strong>0:15 Uhr</strong> nachts ab Schloss Egg in Bernried, zurück zum Regensburger Hauptbahnhof</dd>
+              <dd><strong>0:30 Uhr</strong> nachts ab Schloss Egg in Bernried, zurück zum Regensburger Hauptbahnhof</dd>
             </div>
             <div>
               <dt>Kosten</dt>
@@ -1023,6 +1033,14 @@
             <h3>Falls etwas dazwischenkommt</h3>
             <p>Ob Krankheit oder andere unvorhersehbare Umstände – sollte euch die Teilnahme trotz Zusage nicht möglich sein, gebt uns bitte unbedingt so früh wie möglich Bescheid. Da wir für jeden Gast verbindlich planen, hilft uns eine rechtzeitige Absage sehr.</p>
           </div>
+          <div class="info">
+            <h3>Reden, Spiele und Überraschungen</h3>
+            <p>Ihr habt eine Rede, eine kleine Einlage oder ein Spiel für uns geplant? Wie schön! Damit am Hochzeitstag alles zusammenpasst, stimmt euch bitte vorab mit unseren Trauzeugen ab:</p>
+            <p class="contacts">
+              <span>Melina <a href="tel:+4915121044376">0151 21044376</a></span>
+              <span>Simon <a href="tel:+491702611787">0170 2611787</a></span>
+            </p>
+          </div>
         </div>
       </div>
     </section>
@@ -1033,7 +1051,7 @@
     <p class="kicker">14. August 2027 auf Schloss Egg</p>
   </footer>
 
-  <script src="pdf.js?v=1"></script>
+  <script src="pdf.js?v=2"></script>
   <template id="guest-tpl">
     <div class="guest">
       <div class="guest-head">

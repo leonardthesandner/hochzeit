@@ -15,8 +15,8 @@
   };
 
   const SHUTTLE = {
-    hin: 'Hinfahrt: 12:00 Uhr ab Regensburg Hauptbahnhof, am Wendehammer',
-    rueck: 'Rückfahrt: 0:15 Uhr nachts ab Schloss Egg',
+    hin: 'Hinfahrt: 12:30 Uhr ab Regensburg Hauptbahnhof, am Wendehammer',
+    rueck: 'Rückfahrt: 0:30 Uhr nachts ab Schloss Egg',
     preis: '15 € pro Person, bitte bar bei unseren Trauzeugen bezahlen',
     selbst: 'Parkplätze gibt es direkt am Schloss.'
   };
