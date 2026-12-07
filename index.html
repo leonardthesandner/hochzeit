@@ -482,6 +482,8 @@
     }
     .info h3 { font-size: 1.5rem; }
     .info p { color: var(--ink-soft); max-width: 24rem; margin: 0 auto; }
+    /* Bleibt ein Punkt allein in der letzten Reihe, steht er mittig über die ganze Breite */
+    .info:last-child:nth-child(odd) { grid-column: 1 / -1; }
     .info .contacts { margin-top: 0.75rem; color: var(--ink); }
     .info .contacts span { display: block; }
     .info .contacts a {
@@ -966,7 +968,7 @@
         <div class="sec-head rsvp-head">
           <h2>Zusagen</h2>
           <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
-          <p>Bitte gebt uns bis zum 1. Juni 2027 Bescheid. Ihr könnt alle Personen eurer Einladung in einer Antwort eintragen. Bei Schwierigkeiten könnt ihr uns gerne schreiben.</p>
+          <p>Bitte gebt uns bis zum 15. Februar 2027 Bescheid. Ihr könnt alle Personen eurer Einladung in einer Antwort eintragen. Bei Schwierigkeiten könnt ihr uns gerne schreiben.</p>
         </div>
 
         <form id="rsvp" name="zusage" novalidate>
@@ -1040,6 +1042,10 @@
               <span>Melina <a href="tel:+4915121044376">0151 21044376</a></span>
               <span>Simon <a href="tel:+491702611787">0170 2611787</a></span>
             </p>
+          </div>
+          <div class="info">
+            <h3>Geschenke</h3>
+            <p>Ihr müsst nicht lange überlegen, womit ihr uns eine Freude machen könnt – unser Sparschwein freut sich über jede Unterstützung!</p>
           </div>
         </div>
       </div>
